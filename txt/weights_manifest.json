@@ -1,0 +1,188 @@
+{
+  "model": "VGG16_quant",
+  "bit_width": 4,
+  "layers": [
+    {
+      "name": "features.0",
+      "shape_OIHW": [
+        64,
+        3,
+        3,
+        3
+      ],
+      "file": "weights_int4/features_0_weight_int4.txt",
+      "weight_alpha": 1.7480496168136597,
+      "weight_delta": 0.2497213738305228,
+      "activation_alpha": 2.115046262741089,
+      "activation_delta": 0.14100308418273927
+    },
+    {
+      "name": "features.3",
+      "shape_OIHW": [
+        64,
+        64,
+        3,
+        3
+      ],
+      "file": "weights_int4/features_3_weight_int4.txt",
+      "weight_alpha": 1.887696385383606,
+      "weight_delta": 0.269670912197658,
+      "activation_alpha": 2.0499839782714844,
+      "activation_delta": 0.1366655985514323
+    },
+    {
+      "name": "features.7",
+      "shape_OIHW": [
+        128,
+        64,
+        3,
+        3
+      ],
+      "file": "weights_int4/features_7_weight_int4.txt",
+      "weight_alpha": 1.9655746221542358,
+      "weight_delta": 0.28079637459346224,
+      "activation_alpha": 1.794999122619629,
+      "activation_delta": 0.11966660817464193
+    },
+    {
+      "name": "features.10",
+      "shape_OIHW": [
+        128,
+        128,
+        3,
+        3
+      ],
+      "file": "weights_int4/features_10_weight_int4.txt",
+      "weight_alpha": 1.8831512928009033,
+      "weight_delta": 0.2690216132572719,
+      "activation_alpha": 2.112487554550171,
+      "activation_delta": 0.14083250363667807
+    },
+    {
+      "name": "features.14",
+      "shape_OIHW": [
+        256,
+        128,
+        3,
+        3
+      ],
+      "file": "weights_int4/features_14_weight_int4.txt",
+      "weight_alpha": 2.00172758102417,
+      "weight_delta": 0.28596108300345285,
+      "activation_alpha": 2.0992090702056885,
+      "activation_delta": 0.1399472713470459
+    },
+    {
+      "name": "features.17",
+      "shape_OIHW": [
+        256,
+        256,
+        3,
+        3
+      ],
+      "file": "weights_int4/features_17_weight_int4.txt",
+      "weight_alpha": 1.997079610824585,
+      "weight_delta": 0.285297087260655,
+      "activation_alpha": 2.115194797515869,
+      "activation_delta": 0.14101298650105795
+    },
+    {
+      "name": "features.20",
+      "shape_OIHW": [
+        256,
+        256,
+        3,
+        3
+      ],
+      "file": "weights_int4/features_20_weight_int4.txt",
+      "weight_alpha": 1.909996747970581,
+      "weight_delta": 0.27285667828151156,
+      "activation_alpha": 2.1143078804016113,
+      "activation_delta": 0.14095385869344076
+    },
+    {
+      "name": "features.24",
+      "shape_OIHW": [
+        8,
+        256,
+        3,
+        3
+      ],
+      "file": "weights_int4/features_24_weight_int4.txt",
+      "weight_alpha": 1.8735400438308716,
+      "weight_delta": 0.2676485776901245,
+      "activation_alpha": 2.1122474670410156,
+      "activation_delta": 0.14081649780273436
+    },
+    {
+      "name": "features.27",
+      "shape_OIHW": [
+        8,
+        8,
+        3,
+        3
+      ],
+      "file": "weights_int4/features_27_weight_int4.txt",
+      "weight_alpha": 1.2266579866409302,
+      "weight_delta": 0.1752368552344186,
+      "activation_alpha": 2.116692066192627,
+      "activation_delta": 0.1411128044128418
+    },
+    {
+      "name": "features.30",
+      "shape_OIHW": [
+        512,
+        8,
+        3,
+        3
+      ],
+      "file": "weights_int4/features_30_weight_int4.txt",
+      "weight_alpha": 1.3231357336044312,
+      "weight_delta": 0.18901939051491873,
+      "activation_alpha": 3.3945984840393066,
+      "activation_delta": 0.22630656560262044
+    },
+    {
+      "name": "features.34",
+      "shape_OIHW": [
+        512,
+        512,
+        3,
+        3
+      ],
+      "file": "weights_int4/features_34_weight_int4.txt",
+      "weight_alpha": 1.4632364511489868,
+      "weight_delta": 0.20903377873556955,
+      "activation_alpha": 2.1155824661254883,
+      "activation_delta": 0.14103883107503254
+    },
+    {
+      "name": "features.37",
+      "shape_OIHW": [
+        512,
+        512,
+        3,
+        3
+      ],
+      "file": "weights_int4/features_37_weight_int4.txt",
+      "weight_alpha": 1.3656163215637207,
+      "weight_delta": 0.1950880459376744,
+      "activation_alpha": 2.1155824661254883,
+      "activation_delta": 0.14103883107503254
+    },
+    {
+      "name": "features.40",
+      "shape_OIHW": [
+        512,
+        512,
+        3,
+        3
+      ],
+      "file": "weights_int4/features_40_weight_int4.txt",
+      "weight_alpha": 1.4566478729248047,
+      "weight_delta": 0.2080925532749721,
+      "activation_alpha": 2.115607738494873,
+      "activation_delta": 0.14104051589965821
+    }
+  ]
+}

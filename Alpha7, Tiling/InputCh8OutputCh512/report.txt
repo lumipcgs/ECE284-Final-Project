@@ -1,0 +1,7 @@
+input        : synthetic image (seed 0)
+layer        : features[30]  8->512  n_itile=1 n_otile=64
+act_delta    : 0.226307  w_delta = 0.189019
+recovered vs layer output (before BN): max abs error = 1.144e-05
+x_int range  : 0..15
+max |psum|   : 1041 (limit 32767)
+iverilog     : -Pcore_tb_tile.n_itile=1 -Pcore_tb_tile.n_otile=64
